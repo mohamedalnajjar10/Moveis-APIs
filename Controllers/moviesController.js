@@ -1,6 +1,5 @@
 const asyncHandler = require("express-async-handler");
 const tmdbService = require("../utils/tmdbService");
-
 const ApiError = require("../utils/apiError");
 const Movies = require("../Models/movies");
 
